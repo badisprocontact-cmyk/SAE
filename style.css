@@ -1,0 +1,590 @@
+@font-face {
+  font-family: 'Suzuki Pro Headline';
+  src: url('Suzuki-PRO-Headline.woff') format('woff');
+  font-weight: normal; /* ou 400 */
+  font-style: normal;
+}
+
+
+body {
+    margin: 0;
+    background: #f9f9f9;
+
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 47px;
+    background-color: rgb(255, 255, 255);
+}
+
+/* Menu à gauche */
+#menu {
+    position: absolute;
+    color : #1E2E7C;
+    font-family: 'Roboto';
+    left: 170px;
+    display: flex;
+    align-items: center;
+}
+
+#menu img {
+    width: 27px;
+    height: 27px;
+    margin-right: 10px;
+}
+
+/* Logo au centre */
+#logo img {
+    width: 132px;
+}
+
+/* Cacher la checkbox */
+#burger-toggle {
+    display: none;
+}
+
+#dropdown {
+    display: none; /* caché par défaut */
+    position: absolute;
+    top: 55px;
+    left: 0;
+    background-color: #ffffff;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+#dropdown li {
+    border-bottom: 1px solid #000000;
+}
+
+#dropdown li:last-child {
+    border-bottom: none;
+}
+
+#dropdown li a {
+    display: block;
+    padding: 10px 20px;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+}
+
+#dropdown li a:hover {
+    background-color: #3446a1;
+}
+
+/* Afficher le menu quand la checkbox est cochée */
+#burger-toggle:checked + label + #dropdown {
+    display: block;
+}
+
+/* Style pour le label */
+#menu label {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    color: #1E2E7C;
+    font-weight: 700;
+}
+#image-centree {
+    text-align: center;
+    margin-top: 7px;
+}
+
+#image-centree img {
+    max-width: 100%;
+    height: auto;
+}
+#texte {
+    margin-left: 12%;
+    margin-top: 43px;
+    margin-bottom: 37px;
+}
+
+#texte p {
+    font-family: 'Suzuki Pro Headline', sans-serif;
+    font-size: 24px;
+    color: #1E2E7C;
+    font-weight: 400;
+    
+}
+
+#images-double {
+    text-align: center;
+}
+
+#images-double img {
+    max-width: 38%; /* chaque image prend moins de la moitié de la largeur */
+    height: auto;
+    margin: 0 3px; /* espace entre les images */
+}
+
+#texte1 {
+    margin-left: 12%;
+    margin-top: 55px;
+    margin-bottom: 37px;
+}
+
+#texte1 p {
+    font-family: 'Suzuki Pro Headline', sans-serif;
+    font-size: 24px;
+    color: #1E2E7C;
+    font-weight: 400;
+}   
+
+#images-double1 {
+    text-align: center;
+    margin-bottom: -4px;
+}
+
+#images-double1 img {
+    
+    max-width: 38%; /* chaque image prend moins de la moitié de la largeur */
+    height: auto;
+    margin: 0 10px; /* espace entre les images */
+}
+
+
+
+#blocs-sous-images {
+    text-align: center;
+    margin-top: 0;
+    display: flex;            /* nouveau */
+    justify-content: center;  /* centre les blocs horizontalement */
+    gap: 5px; 
+    margin-bottom: 50px;
+}
+
+#blocs-sous-images .bloc-couleur {
+    display: flex;  
+    gap: 10px;
+    align-items: center;
+    width: 38%; /* même largeur que les images */
+    height: 152px; /* hauteur du bloc */
+    background-color: #ffffff;
+    margin: 0 7px;
+    overflow: hidden;
+}
+
+#blocs-sous-images .bloc-couleur p {
+    text-align: left;
+    line-height: 27px;
+    font-family: 'Montserrat', sans-serif;
+    color: rgb(0, 49, 69);
+    margin-top: 25px;
+    margin-left: 30px;
+    font-size: 16px;
+}
+
+#blocs-sous-images .bold {
+    font-weight: 700;
+}
+
+#blocs-sous-images .bloc-couleur img {
+    margin-left: 25px; /* réduit l’espace entre texte et image */
+    margin-bottom: 15px;
+    cursor: pointer;   /* indique que c’est cliquable */
+    display: block;
+
+}
+
+footer {
+    background-color: #ffffff; /* rouge Suzuki */
+    padding-top: 5px;
+    padding-bottom: 100px;
+}
+
+/* FOOTER PART 1 */
+#footer-part1 {
+    background-color: #f2f2f2; /* gris très clair */
+    text-align: center;
+    padding: 30px 20px;
+    margin-left: 170px;
+    margin-right: 170px;
+    margin-top: 70px;
+}
+
+#footer-part1 p {
+    font-family: 'Montserrat', sans-serif;
+    color: #000000;
+    font-weight:600;
+    font-size: 14px;
+    margin: 0 0 20px 0; /* espace entre le texte et les icônes */
+}
+
+.footer-icons {
+    display: flex;
+    justify-content: center;
+    gap: 80px; /* espace entre les icônes */
+}
+
+.footer-icons a img {
+    width: 30px;
+    height: 30px;
+}
+
+/* FOOTER PART 2 : ligne sans fond */
+#footer-part2 {
+    display: flex;
+    justify-content: space-between; /* répartit les 5 zones */
+    align-items: center;
+    padding: 30px 150px;  /* espace vertical et horizontal */
+    flex-wrap: wrap;      /* pour mobile */
+    
+}
+
+#footer-part2 .zone {
+    flex: 1;               /* chaque zone prend la même largeur */
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    color: #003145;       /* couleur du texte adaptée au fond du site */
+}
+
+#footer-part2 .logo-footer img {
+    width: 132px;  /* taille du logo */
+    height: auto;
+    margin-left: 180px;
+    margin-right: 180px;
+}
+
+/* FOOTER PART 3 : texte centré */
+#footer-part3 {
+    text-align: center;           /* centre le texte */
+    margin-bottom: 70px;
+    
+}
+
+#footer-part3 p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    color: #003145;               /* couleur adaptée au site */
+    margin: 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.fixed-image {
+    position: absolute;      /* fixée par rapport à la fenêtre */
+    top: 850px;           /* distance depuis le haut de la fenêtre */
+    left: 165px;           /* distance depuis la gauche */
+    max-width: 600px;
+    height: auto;
+
+}
+
+.fixed-button {
+    position: absolute;      /* fixée par rapport à la fenêtre */
+    font-family: 'Montserrat';
+    top: 1000px;           /* ajuster selon l’image */
+    right: 270px;          /* distance depuis la droite */
+    padding: 12px 24px;
+    background-color: #1E2E7C;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+  
+}
+
+.fixed-image2 {
+    position: absolute;      /* fixée par rapport à la fenêtre */
+    top: 1300px;           /* distance depuis le haut de la fenêtre */
+    left: 780px;           /* distance depuis la gauche */
+    max-width: 530px;
+    height: auto;
+
+}
+
+.texte-droite {
+    font-family: 'Suzuki Pro Headline';
+    margin-left : 250px; 
+    font-size: 30px;
+    font-weight: 700;
+    color:#1E2E7C;
+    margin-top : 600px;
+}
+
+.fixed-image3 {
+    position: absolute;      /* fixée par rapport à la fenêtre */
+    top: 1700px;           /* distance depuis le haut de la fenêtre */
+    left: 200px;           /* distance depuis la gauche */
+    max-width: 530px;
+    height: auto;
+
+}
+
+.texte-gauche {
+    font-family: 'Suzuki Pro Headline';
+    margin-left : 950px; 
+    font-size: 30px;
+    font-weight: 700;
+    color:#1E2E7C;
+    margin-top : 290px;
+    margin-bottom: 200px;
+}
+
+#demande {
+  margin-top: 10px;
+  height: 100vh; /* plein écran */
+  
+  background-image: url('fondmoto.png.jpg');
+  background-repeat: no-repeat;
+
+  /* Taille personnalisée pour ne pas couper trop l'image */
+  background-size: 104%;  /* plus grand que la section pour pouvoir décaler */
+  
+  /* Position précise : centre horizontalement + -300px en haut */
+  background-position: 0px -300px; 
+
+  
+}
+
+
+.bloc-bleu {
+    background-color: #1E2E7C; /* bleu Suzuki */
+    color: white;
+    width: 90%;
+    max-width: 1000px;         /* limite la largeur sur grand écran */
+    padding: 80px 100px;
+    text-align: center;
+    margin: 50px auto;        /* centré et avec marge verticale */
+    margin-top: -400px;
+
+}
+
+.bloc-bleu h2 {
+    font-family: 'Suzuki Pro Headline', sans-serif;
+    font-size: 40px;
+    margin-bottom: 30px;
+    margin-top: -20px;
+}
+
+.bloc-bleu input[type="text"] {
+    padding: 10px;
+    width: 100%;
+    max-width: 300px;
+    border: none;
+    margin-bottom: 10px;
+  
+}
+
+.choix-section {
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: -80px;
+    margin-bottom: 200px;
+}
+
+.choix-section h2 {
+    font-family: 'Suzuki Pro Headline', sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    color: #1E2E7C;
+    margin-bottom: 25px;
+}
+
+.choix-boutons {
+    display: flex;
+    justify-content: center;
+    gap: 20px; /* espace entre les boutons */
+    flex-wrap: wrap; /* pour mobile */
+}
+
+.choix-btn {
+    font-family: 'Suzuki Pro Headline', sans-serif;
+    font-size: 20px;
+    padding: 12px 15px;
+    background-color: #1E2E7C;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+#demande1 {
+  margin-top: 10px;
+  height: 100vh; /* plein écran */
+  
+  background-image: url('fondmoto2.jpg');
+  background-repeat: no-repeat;
+
+  /* Taille personnalisée pour ne pas couper trop l'image */
+  background-size: 104%;  /* plus grand que la section pour pouvoir décaler */
+  
+  /* Position précise : centre horizontalement + -300px en haut */
+  background-position: 0px -300px; 
+  margin-bottom: -300px;
+
+  
+}
+
+
+.titre-separe {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 50px 0; /* espace vertical */
+    gap: 15px;      /* espace entre le texte et les lignes */
+}
+
+.titre-separe h2 {
+    font-family: 'Suzuki Pro Headline', sans-serif;
+    font-size: 24px;
+    color: #1E2E7C;
+    margin: 0;
+    white-space: nowrap; /* empêche le texte de se casser */
+}
+
+.titre-separe .ligne {
+    flex: 1; /* la ligne prend tout l’espace disponible */
+    height: 1px;
+    background-color: #ccc; /* gris clair */
+}
+.images-trois{
+    text-align: center;
+}
+.images-trois a {
+    
+    
+    gap: 20px;               /* espace entre les images */
+    margin: 30px 10px;          /* espace au-dessus et en dessous */
+    flex-wrap: wrap;          /* pour que ça passe en colonne sur petit écran */
+}
+
+.images-trois img {
+    max-width: 10%;          /* chaque image prend 30% de la largeur */
+    height: auto;            /* garde les proportions */
+    border-radius: 8px;      /* coins légèrement arrondis, optionnel */
+}
+
+
+#demande2 {
+  margin-top: 10px;
+  height: 100vh; /* plein écran */
+  
+  background-image: url('AAA1.webp');
+  background-repeat: no-repeat;
+
+  /* Taille personnalisée pour ne pas couper trop l'image */
+  background-size: 104%;  /* plus grand que la section pour pouvoir décaler */
+  
+  /* Position précise : centre horizontalement + -300px en haut */
+  background-position: 0px -300px; 
+  margin-bottom: -300px;
+
+  
+}
+
+
+
+/* Conteneur général */
+.formulaire-sous-image {
+    display: flex;
+    flex-direction: column; /* chaque ligne sur sa propre ligne */
+    align-items: center;    /* centre horizontalement */
+    gap: 20px;              /* espace entre lignes */
+    margin-top: 280px;      /* ajuster pour être sous l'image */
+    margin-bottom: 50px;
+}
+
+/* Chaque ligne de champs */
+.ligne-champs {
+    display: flex;
+    gap: 20px;               /* espace entre champs sur la ligne */
+    justify-content: center;
+    flex-wrap: wrap;         /* pour mobile */
+    margin-bottom: 30px ;
+}
+
+/* Inputs et selects uniformes */
+.ligne-champs > input,
+.ligne-champs > select {
+    width: 400px;             /* largeur identique pour tous */
+    height: 44px;             /* hauteur identique */
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+
+    background-color: #f0f0f0;
+    font-size: 12px;
+    outline: none;
+    box-sizing: border-box;   /* inclut padding dans la largeur */
+    appearance: none;         /* supprime style natif du select */
+}
+
+/* Bord rouge si requis vide */
+.ligne-champs > input:invalid,
+.ligne-champs > select:invalid {
+    border-color: red;
+}
+
+/* Conteneur radio centré */
+.radio-centre {
+    display: flex;
+    justify-content: center; /* centre horizontalement */
+    margin-top: 20px;        /* espace au-dessus */
+    margin-bottom: 50px;     /* espace en dessous */
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    color: #003145;
+}
+
+/* Le texte à côté du radio */
+.radio-centre label {
+    display: flex;
+    align-items: center;     /* aligne radio et texte verticalement */
+    gap: 10px;               /* espace entre le bouton et le texte */
+    cursor: pointer;
+}
+
+
+/* Conteneur pour centrer le bouton */
+.bouton-centre {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;   /* espace au-dessus */
+    margin-bottom: 50px; /* espace en dessous */
+}
+
+/* Style du bouton */
+.bouton-centre button {
+    background-color: #1E2E7C; /* bleu Suzuki */
+    color: white;              /* texte blanc */
+    border: none;              /* pas de bordure */
+    padding: 12px 100px;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Effet hover */
+.bouton-centre button:hover {
+    background-color: #3446a1; /* bleu un peu plus foncé au survol */
+}
+
+
+
+
